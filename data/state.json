@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-11-09T23:26:28.218116+00:00",
+  "last_run_at": "2026-11-24T01:40:00.029460+00:00",
   "seen_source_urls": [
     "https://aws.amazon.com/blogs/machine-learning/toolsimulator-scalable-tool-testing-for-ai-agents/",
     "https://aws.amazon.com/blogs/machine-learning/omnichannel-ordering-with-amazon-bedrock-agentcore-and-amazon-nova-2-sonic/",
@@ -106,6 +106,9 @@
     "https://aws.amazon.com/blogs/machine-learning/professional-work-deserves-professional-tools-meet-aws-quick/",
     "https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate/",
     "https://aws.amazon.com/blogs/machine-learning/four-layers-of-context-engineering-for-production-ai-agents-how-deep-insight-applies-them-in-working-code/",
-    "https://openai.com/index/merge-builds-with-openai"
+    "https://openai.com/index/merge-builds-with-openai",
+    "https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/",
+    "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
+    "https://towardsdatascience.com/five-guardrails-that-limit-the-damage-an-ai-agent-can-do/"
   ]
 }
