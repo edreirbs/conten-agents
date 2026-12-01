@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-11-24T01:40:00.029460+00:00",
+  "last_run_at": "2026-12-01T04:41:04.291801+00:00",
   "seen_source_urls": [
     "https://aws.amazon.com/blogs/machine-learning/toolsimulator-scalable-tool-testing-for-ai-agents/",
     "https://aws.amazon.com/blogs/machine-learning/omnichannel-ordering-with-amazon-bedrock-agentcore-and-amazon-nova-2-sonic/",
@@ -109,6 +109,9 @@
     "https://openai.com/index/merge-builds-with-openai",
     "https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers/",
     "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
-    "https://towardsdatascience.com/five-guardrails-that-limit-the-damage-an-ai-agent-can-do/"
+    "https://towardsdatascience.com/five-guardrails-that-limit-the-damage-an-ai-agent-can-do/",
+    "https://openai.com/business/customer-stories/netomi-2026",
+    "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/"
   ]
 }
