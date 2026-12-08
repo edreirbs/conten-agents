@@ -1,5 +1,64 @@
 [
   {
+    "id": "2026-12-08T03:30:45.976708+00:00",
+    "title": "Cuando los agentes de IA no escalan: exigir propiedad, orquestación y control",
+    "deck": "La promesa de los “agentes” choca con la realidad operativa: sin propiedad de equipo, permisos claros y una capa de orquestación gobernada, los pilotos mueren en producción.",
+    "slug": "agentes-ia-propiedad-gobernanza-resultados",
+    "excerpt": "La mayoría de pilotos de agentes de IA fracasan por falta de responsabilidad, control y métricas. Un marco práctico de tres capas convierte prototipos en sistemas útiles y medibles.",
+    "seo_description": "Cómo convertir pilotos de agentes de IA en sistemas productivos: marco de tres capas (propiedad por equipo, orquestación compartida, control de seguridad) y checklist operativo para pasar a producción en 90 días.",
+    "pull_quote": "Los agentes fallan por decisión, no por algoritmo.",
+    "key_takeaways": [
+      "La propiedad por equipo es la palanca que convierte pruebas en responsabilidad operativa.",
+      "Una capa de orquestación compartida evita duplicaciones, simplifica permisos y facilita métricas.",
+      "Control y trazabilidad (human-in-the-loop en escrituras, registros, verificación de identidad) son no negociables para producción."
+    ],
+    "cover_label": "Propiedad y control",
+    "cover_theme": "systems",
+    "cta_title": "Diagnóstico y piloto en 90 días",
+    "cta_body": "Si su organización está acumulando agentes en pruebas sin resultados sostenidos, es hora de cambiar el criterio por el experimento. Proponemos un diagnóstico operativo de 4 sesiones y un piloto de 90 días que establece propiedad por equipo, orquestación gobernada y controles de seguridad. La salida: un agente medible en producción y un playbook para replicar. Conversamos y diseñamos el primer sprint.",
+    "keywords": [
+      "agentes de IA",
+      "gobernanza",
+      "orquestación",
+      "propiedad por equipo",
+      "producción",
+      "automatización",
+      "monitoring",
+      "human-in-the-loop",
+      "seguridad",
+      "operaciones"
+    ],
+    "image_query": "equipo ejecutivo revisando tablero operativo de IA con agentes en producción y métricas de gobernanza",
+    "article_html": "<p>Las presentaciones prometen agentes que trabajan solos, responden a clientes y corrigen procesos sin intervención humana. La realidad, en la mayoría de empresas, es otra: decenas de pilotos, pocos resultados sostenibles y soporte técnico desbordado.</p><p>Promesa: agentes autónomos. Realidad: caos de responsabilidad.</p><p>Los agentes no fallan por falta de potencia de cómputo ni por modelos inferiores. Fallan porque nadie firmó por su comportamiento, nadie midió su impacto y nadie puso límites claros a sus permisos. Ese es el problema operativo. Y ese es el problema que debe resolverse primero.</p><h2>Golpe editorial</h2><p>Los agentes fallan por decisión, no por algoritmo.</p><h2>La tesis: un marco de tres capas que convierte pilotos en sistemas</h2><p>No pedimos más experimentos. Pedimos estructura. Tres capas interdependientes convierten prototipos en herramientas operativas:</p><ul>\n  <li><strong>Propiedad por equipo:</strong> cada agente tiene un “dueño” funcional responsable de objetivos, datos y adopción.</li>\n  <li><strong>Orquestación compartida:</strong> una capa técnica que normaliza permisos, colas, memoria semántica y rutas de fallos.</li>\n  <li><strong>Control y seguridad:</strong> identidad verificada en cada salto, human-in-the-loop para escrituras críticas y trazabilidad completa.</li>\n</ul><p>Juntas, estas capas reducen la fricción entre TI, operaciones y negocio. Separadas, producen pilotos que nunca salen de un repositorio de experimentos.</p><h2>Qué significa esto en el día a día</h2><p>Traducido a operaciones, el marco cambia responsabilidades, indicadores y procesos:</p><ul>\n  <li><strong>Responsabilidades claras:</strong> el líder de área firma el impacto (ej.: 40% menos tiempo de resolución), el equipo de plataforma mantiene la orquestación, seguridad valida permisos.</li>\n  <li><strong>Indicadores de éxito:</strong> tasa de fallos por interacciones, tiempo medio de intervención humana, reducción de expedientes escalados, ahorro en horas de soporte.</li>\n  <li><strong>Procesos alterados:</strong> cambios en runbooks, entrenamiento a usuarios, cláusulas en acuerdos de nivel de servicio sobre decisiones automatizadas.</li>\n  <li><strong>Coste/beneficio realista:</strong> coste inicial de integración y gobernanza vs. ahorro recurrente en horas operativas y mejor trazabilidad de decisiones.</li>\n</ul><h2>Ejemplos cortos — lecciones prácticas</h2><ul>\n  <li><strong>Telia (caso práctico):</strong> equipos crearon y poseyeron agentes por dominio; una capa común verificó identidad y auditable cada acción. Resultado: un agente redujo el esfuerzo de soporte en casi 90% en una función específica.</li>\n  <li><strong>Acceso a datos controlado:</strong> cuando los agentes leen archivos o CRMs, la orquestación central aplica políticas; sin esto, cada piloto reimplementa permisos y expone riesgos.</li>\n  <li><strong>Memoria semántica compartida:</strong> evita duplicación de contexto entre agentes y permite métricas comparables; sin ella, los equipos miden «éxito» con criterios distintos.</li>\n</ul><h2>Checklist operativo para pasar un agente a producción en 90 días</h2><p>Planteamos un roadmap de 12 semanas, con entregables y responsables:</p><ol>\n  <li><strong>Día 0–7: Alineación y KPIs.</strong>\n    <ul>\n      <li>Responsable: sponsor de negocio + líder de operación.</li>\n      <li>Entregable: objetivo cuantificado (ej.: reducir TTR en 30% para X proceso), SLA objetivo y criterios de rollback.</li>\n    </ul>\n  </li>\n  <li><strong>Semana 2–3: Diseño de permisos y gobernanza.</strong>\n    <ul>\n      <li>Responsable: seguridad + plataforma.</li>\n      <li>Entregable: matriz de permisos, políticas de acceso a datos, flujo de approvals para escritura.</li>\n    </ul>\n  </li>\n  <li><strong>Semana 4–6: Construcción del agente y orquestación.</strong>\n    <ul>\n      <li>Responsable: equipo propietario del dominio + equipo de orquestación.</li>\n      <li>Entregable: agente integrado a la capa de orquestación con trazabilidad de eventos, logs y semántica compartida.</li>\n    </ul>\n  </li>\n  <li><strong>Semana 7–9: Pruebas operativas y simulación de fallos.</strong>\n    <ul>\n      <li>Responsable: QA operativo.</li>\n      <li>Entregable: pruebas de carga, escalado a humano, pruebas de permisos y rollback automatizado.</li>\n    </ul>\n  </li>\n  <li><strong>Semana 10–12: Piloto controlado y revisión de impacto.</strong>\n    <ul>\n      <li>Responsable: sponsor + métricas.</li>\n      <li>Entregable: informe de impacto vs. KPI, plan de despliegue ampliado o cierre.</li>\n    </ul>\n  </li>\n</ol><h2>Métricas que importan (no las de moda)</h2><ul>\n  <li>Reducción del tiempo medio de resolución (TTR) en procesos cubiertos.</li>\n  <li>Tasa de intervención humana en escrituras críticas.</li>\n  <li>Incidentes de seguridad relacionados con permisos por agente.</li>\n  <li>Adopción por usuarios clave y satisfacción del área dueña.</li>\n</ul><h2>Riesgos y cómo mitigarlos</h2><p>Los errores más comunes tienen mitigaciones prácticas:</p><ul>\n  <li><strong>Propiedad difusa:</strong> exigir un responsable funcional que firme objetivos y presupuesto operativo.</li>\n  <li><strong>Fragmentación técnica:</strong> imponer la orquestación como requisito de integración, no como opción.</li>\n  <li><strong>Exposición de datos:</strong> human-in-the-loop obligatorio para escrituras y registro auditable de decisiones.</li>\n</ul><h2>Cierre consultivo</h2><p>Si su organización acumula agentes sin valor sostenido, el problema no es la tecnología: es la falta de criterios operativos. Implementar propiedad por equipo, una capa de orquestación compartida y controles de seguridad transforma pilotos en sistemas repetibles y medibles.</p><p>¿El siguiente paso? Un diagnóstico de cuatro sesiones para mapear ownership, riesgos y potencial de ahorro—seguido de un piloto de 90 días que deja un agente productivo y un playbook replicable. No es teoría; es ejecución con responsabilidad.</p>",
+    "linkedin_text": "La mayoría de pilotos de agentes de IA no escala porque no hay quien los firme ni quien los controle. Propiedad por equipo, orquestación compartida y controles de seguridad: ese es el marco que convierte prototipos en sistemas útiles. En el artículo explicamos el roadmap operativo de 90 días y la checklist para pasar a producción sin sorpresas. Leelo aquí: https://edreirbs.github.io/conten-agents/blog/agentes-ia-propiedad-gobernanza-resultados.html",
+    "source_name": "AWS Machine Learning Blog",
+    "source_urls": [
+      "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+      "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+      "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/"
+    ],
+    "published_at": "2026-12-08T03:30:45.976708+00:00",
+    "canonical_url": "https://edreirbs.github.io/conten-agents/blog/agentes-ia-propiedad-gobernanza-resultados.html",
+    "linkedin": {
+      "status": "skipped",
+      "post_reference": null
+    },
+    "editorial_role": {
+      "id": "good_practice",
+      "label": "Buena práctica",
+      "goal": "convertir experiencia y mejores prácticas en guías accionables"
+    },
+    "cover_image": {
+      "provider": "pexels",
+      "url": "https://images.pexels.com/photos/8353776/pexels-photo-8353776.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Professionals collaborating on a project in a modern office setting.",
+      "photographer": "Kampus Production",
+      "photographer_url": "https://www.pexels.com/@kampus",
+      "source_url": "https://www.pexels.com/photo/three-men-in-black-suit-looking-at-computer-screen-8353776/",
+      "attribution_label": "Foto vía Pexels"
+    }
+  },
+  {
     "id": "2026-12-01T04:41:03.910837+00:00",
     "title": "Cuando la 'web agente' decide por el cliente: gobernanza antes de escala",
     "deck": "La promesa de personalización en tiempo real choca con riesgos operativos. Convertir juicio automático en un proceso repetible exige criterios claros.",
